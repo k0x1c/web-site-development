@@ -8,5 +8,6 @@ Workshop assignments from the [course workshop site](https://laurea-ammattikorke
 | --- | --- |
 | [WS03](WS03/) | Workshop 3 – Advanced CSS Techniques |
 | [WS04](WS04/) | Workshop 4 – Page Layout Techniques |
+| [WS05](WS05/) | Workshop 5 – Responsive Design |
 
-The site is published with GitHub Pages: the root page links to every workshop, and each workshop is at `.../WS03/`, `.../WS04/` and so on.
+The site is published with GitHub Pages: the root page links to every workshop, and each workshop is at `.../WS03/`, `.../WS04/`, `.../WS05/` and so on.
