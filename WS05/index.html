@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Workshop 5: responsive layout, responsive image, media queries and a responsive navigation bar.">
+  <title>Workshop 5 – Responsive Design</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>Workshop 5: Responsive Design</h1>
+    <p class="subtitle">David Zani · Web Site Development</p>
+
+    <!-- Task 4: navigation bar that collapses into a menu button on small screens -->
+    <nav class="responsive-nav" aria-label="Workshop tasks">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-list">☰ Menu</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#layout">Layout</a></li>
+        <li><a href="#image">Image</a></li>
+        <li><a href="#media-queries">Media queries</a></li>
+        <li><a href="#navigation">Navigation</a></li>
+        <li><a href="#testing">Testing</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Task 1: Responsive layout -->
+    <section id="layout">
+      <h2>Task 1: Responsive Layout</h2>
+      <p>Two columns side by side on larger screens, and one column on screens 600px wide or narrower.</p>
+      <div class="responsive-container">
+        <div class="column">Column 1</div>
+        <div class="column">Column 2</div>
+      </div>
+    </section>
+
+    <!-- Task 2: Responsive image -->
+    <section id="image">
+      <h2>Task 2: Responsive Image</h2>
+      <p>The image is never wider than its container, so it shrinks on small screens and keeps its shape.</p>
+      <img src="./images/skyline.svg" alt="Illustration of a city skyline at night" class="responsive-image"
+        width="1200" height="600">
+    </section>
+
+    <!-- Task 3: Media queries -->
+    <section id="media-queries">
+      <h2>Task 3: Media Queries</h2>
+      <p>
+        The box below is light coral when the window is 600px wide or narrower, and light blue when it is 601px
+        or wider.
+      </p>
+      <div class="media-query-box">Resize the window to see the effect</div>
+    </section>
+
+    <!-- Task 4: Responsive navigation bar (the menu at the top of the page) -->
+    <section id="navigation">
+      <h2>Task 4: Responsive Navigation Bar</h2>
+      <p>
+        The menu at the top of the page shows its links in a row on larger screens. On screens 600px wide or
+        narrower, the links are hidden behind the ☰ Menu button: click it to open or close the menu.
+      </p>
+    </section>
+
+    <!-- Task 5: Testing the responsive design -->
+    <section id="testing">
+      <h2>Task 5: Testing the Responsive Design</h2>
+      <p>The page was tested in the browser's responsive design mode at three screen widths:</p>
+      <table>
+        <tr>
+          <th>Screen</th>
+          <th>Width</th>
+          <th>Result</th>
+        </tr>
+        <tr>
+          <td>Phone</td>
+          <td>375px</td>
+          <td>One column, ☰ Menu button, light coral box, image fits the screen</td>
+        </tr>
+        <tr>
+          <td>Tablet</td>
+          <td>768px</td>
+          <td>Two columns, menu links in a row, light blue box</td>
+        </tr>
+        <tr>
+          <td>Desktop</td>
+          <td>1280px</td>
+          <td>Two columns, menu links in a row, light blue box</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 David Zani · <a href="../index.html">All workshops</a></p>
+  </footer>
+</body>
+
+</html>

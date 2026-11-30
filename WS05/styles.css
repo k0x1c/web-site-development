@@ -1,0 +1,192 @@
+/* ==========================================================
+   Workshop 5 – Responsive Design
+   ========================================================== */
+
+/* ---------- Base styles ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2933;
+  background-color: #f3f5f7;
+}
+
+/* White links in the dark footer */
+.site-footer a {
+  color: #fff;
+}
+
+.site-header {
+  background-color: #0b4f6c;
+  color: #fff;
+  padding: 1.5rem 1rem 0;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.site-header .subtitle {
+  margin: 0.25rem 0 1rem;
+  color: #cde8f5;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+section {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+section h2 {
+  margin-top: 0;
+  color: #0b4f6c;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+.site-footer {
+  background-color: #0b4f6c;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ---------- Task 1: Responsive layout ---------- */
+.responsive-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.column {
+  flex: 1;
+  padding: 10px;
+  min-height: 100px;
+  background-color: #e0f2f1;
+  border: 1px solid #b2dfdb;
+  border-radius: 6px;
+}
+
+/* One column on screens 600px wide or narrower */
+@media (max-width: 600px) {
+  .column {
+    flex: 100%;
+  }
+}
+
+/* ---------- Task 2: Responsive image ---------- */
+.responsive-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ---------- Task 3: Media queries ---------- */
+.media-query-box {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Narrow screens: 600px or less */
+@media (max-width: 600px) {
+  .media-query-box {
+    background-color: lightcoral;
+  }
+}
+
+/* Wider screens: 601px or more */
+@media (min-width: 601px) {
+  .media-query-box {
+    background-color: lightblue;
+  }
+}
+
+/* ---------- Task 4: Responsive navigation bar ---------- */
+.responsive-nav .nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.responsive-nav .nav-list a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.responsive-nav .nav-list a:hover,
+.responsive-nav .nav-list a:focus {
+  border-bottom-color: #8fd3f4;
+}
+
+/* The menu button is only needed on small screens */
+.responsive-nav .menu-toggle {
+  display: none;
+  margin: 0 auto 1rem;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  color: #fff;
+  background-color: transparent;
+  border: 2px solid #8fd3f4;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Small screens: hide the links and show the menu button */
+@media (max-width: 600px) {
+  .responsive-nav .nav-list {
+    display: none;
+  }
+
+  .responsive-nav .menu-toggle {
+    display: block;
+  }
+
+  /* script.js adds the "open" class when the button is clicked */
+  .responsive-nav .nav-list.open {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+  }
+}
